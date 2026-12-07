@@ -6,7 +6,7 @@ The hosted Themer service ([themer.sanity.build](https://themer.sanity.build)) a
 npm install @sanity/themer-legacy
 ```
 
-`@sanity/ui` is its only peer dependency, so the themes are built with the `@sanity/ui` your Studio already has. It supports `@sanity/ui` 2, 3 and 4, one of which every Studio since `sanity` 3.25 ships with, and all three generate the same colors as the hosted service.
+`@sanity/ui` is its only dependency, installed with it, so there is nothing else to add to your Studio.
 
 ## Migrating from themer.sanity.build
 

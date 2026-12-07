@@ -39,11 +39,11 @@ Standard scripts live in the root `package.json` (`lint`, `test`, `build`,
   through Node's native TypeScript support, so `pnpm build` needs Node
   `>=22.18` (CI uses the current LTS).
 - Cross-repo dependencies (`@sanity/ui`, `@sanity/color`) come from npm through
-  the pnpm catalog. `@sanity/ui` is `@sanity/themer-legacy`'s only peer
-  dependency, at `^2 || ^3 || ^4`: the generator builds its themes with the
-  Studio's own `@sanity/ui`, and all three majors generate the hosted colors
-  byte for byte. The workspace develops and tests against the catalog's v4
-  range.
+  the pnpm catalog. `@sanity/ui` is `@sanity/themer-legacy`'s only
+  dependency, a regular one on the catalog's v4 range, which the workspace
+  develops and tests against. `@sanity/ui` and `@sanity/icons` are never peer
+  dependencies here, even though `@sanity/ui` 2 and 3 generate the hosted
+  colors byte for byte too.
 - `@sanity/ui` from npm doesn't import its own CSS, so
   `apps/storybook/.storybook/preview.tsx` imports `@sanity/ui/styles.css`.
 - `pnpm test` runs the unit tests with vitest: `packages/themer-legacy` (in

@@ -428,6 +428,13 @@ importers:
         version: 5.0.2(@edge-runtime/vm@5.0.0)(@types/node@24.19.0)(@vitest/browser-playwright@5.0.2)(@vitest/coverage-v8@5.0.2)(@vitest/ui@5.0.2)(jsdom@23.2.0(supports-color@8.1.1))(vite@8.3.1(@types/node@24.19.0)(esbuild@0.20.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
 
   packages/themer-legacy:
+    dependencies:
+      '@sanity/ui':
+        specifier: 'catalog:'
+        version: 4.2.7(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(styled-components@6.5.3(css-to-react-native@3.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))
+      sanity:
+        specifier: ^3 || ^4 || ^5 || ^6 || ^7
+        version: 3.37.1(@types/node@24.19.0)(styled-components@6.5.3(css-to-react-native@3.2.0))(supports-color@8.1.1)(terser@5.51.2)
     devDependencies:
       '@sanity/color':
         specifier: 'catalog:'
@@ -435,9 +442,6 @@ importers:
       '@sanity/tsdown-config':
         specifier: 'catalog:'
         version: 0.28.2(@babel/core@7.29.7(supports-color@8.1.1))(@rolldown/plugin-babel@0.2.4(@babel/core@7.29.7(supports-color@8.1.1))(@babel/runtime@7.29.7)(rolldown@1.2.11)(vite@8.3.1(@types/node@24.19.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(@types/node@24.19.0)(babel-plugin-macros@3.1.0)(tsdown@0.23.0(oxc-resolver@11.24.2)(publint@0.3.24)(typescript@7.0.2)(unrun@0.3.1))(typescript@7.0.2)(vite@8.3.1(@types/node@24.19.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@sanity/ui':
-        specifier: 'catalog:'
-        version: 4.2.7(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(styled-components@6.5.3(css-to-react-native@3.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))
       '@types/node':
         specifier: 'catalog:'
         version: 24.19.0
@@ -10126,12 +10130,50 @@ snapshots:
       - react-dom
       - supports-color
 
+  '@sanity/portable-text-editor@3.37.1(rxjs@7.8.2)(styled-components@6.5.3(css-to-react-native@3.2.0))(supports-color@8.1.1)':
+    dependencies:
+      '@sanity/block-tools': 3.37.1
+      '@sanity/schema': 3.37.1(supports-color@8.1.1)
+      '@sanity/types': 3.37.1
+      '@sanity/util': 3.37.1
+      debug: 3.2.7(supports-color@8.1.1)
+      is-hotkey-esm: 1.0.0
+      lodash: 4.18.1
+      rxjs: 7.8.2
+      slate: 0.100.0
+      slate-react: 0.101.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(slate@0.100.0)
+      styled-components: 6.5.3(css-to-react-native@3.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+    transitivePeerDependencies:
+      - react-dom
+      - supports-color
+
   '@sanity/presentation@1.12.3(@sanity/client@6.15.11)(react-dom@18.2.0(react@18.2.0))(react-is@18.2.0)(react@18.2.0)(styled-components@6.1.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0))':
     dependencies:
       '@sanity/client': 6.15.11
       '@sanity/icons': 2.11.7(react@18.2.0)
       '@sanity/preview-url-secret': 1.6.7(@sanity/client@6.15.11)
       '@sanity/ui': 2.1.1(react-dom@18.2.0(react@18.2.0))(react-is@18.2.0)(react@18.2.0)(styled-components@6.1.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
+      '@sanity/uuid': 3.0.2
+      '@types/lodash.isequal': 4.5.8
+      fast-deep-equal: 3.1.3
+      framer-motion: 11.0.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      lodash.isequal: 4.5.0
+      mendoza: 3.0.6
+      mnemonist: 0.39.8
+      rxjs: 7.8.2
+      suspend-react: 0.1.3(react@18.2.0)
+    transitivePeerDependencies:
+      - react
+      - react-dom
+      - react-is
+      - styled-components
+
+  '@sanity/presentation@1.12.3(@sanity/client@6.15.11)(react-is@18.2.0)(styled-components@6.5.3(css-to-react-native@3.2.0))':
+    dependencies:
+      '@sanity/client': 6.15.11
+      '@sanity/icons': 2.11.7(react@18.2.0)
+      '@sanity/preview-url-secret': 1.6.7(@sanity/client@6.15.11)
+      '@sanity/ui': 2.1.1(react-is@18.2.0)(styled-components@6.5.3(css-to-react-native@3.2.0))
       '@sanity/uuid': 3.0.2
       '@types/lodash.isequal': 4.5.8
       fast-deep-equal: 3.1.3
@@ -10241,6 +10283,17 @@ snapshots:
       react-is: 18.2.0
       react-refractor: 2.1.7(react@18.2.0)
       styled-components: 6.1.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+
+  '@sanity/ui@2.1.1(react-is@18.2.0)(styled-components@6.5.3(css-to-react-native@3.2.0))':
+    dependencies:
+      '@floating-ui/react-dom': 2.1.9(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@sanity/color': 3.0.8
+      '@sanity/icons': 2.11.7(react@18.2.0)
+      csstype: 3.2.3
+      framer-motion: 11.0.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      react-is: 18.2.0
+      react-refractor: 2.1.7(react@18.2.0)
+      styled-components: 6.5.3(css-to-react-native@3.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
 
   '@sanity/ui@4.2.7(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(styled-components@6.5.3(css-to-react-native@3.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))':
     dependencies:
@@ -10784,7 +10837,7 @@ snapshots:
 
   '@vercel/stega@0.1.0': {}
 
-  '@vitejs/plugin-react@4.2.1(supports-color@8.1.1)(vite@4.5.3(@types/node@24.19.0)(lightningcss@1.33.0)(terser@5.51.2))':
+  '@vitejs/plugin-react@4.2.1(supports-color@8.1.1)(vite@4.5.3(@types/node@24.19.0)(terser@5.51.2))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/plugin-transform-react-jsx-self': 7.24.1(@babel/core@7.29.7(supports-color@8.1.1))
@@ -13883,7 +13936,7 @@ snapshots:
       '@types/speakingurl': 13.0.6
       '@types/tar-stream': 3.1.3
       '@types/use-sync-external-store': 0.0.6
-      '@vitejs/plugin-react': 4.2.1(supports-color@8.1.1)(vite@4.5.3(@types/node@24.19.0)(lightningcss@1.33.0)(terser@5.51.2))
+      '@vitejs/plugin-react': 4.2.1(supports-color@8.1.1)(vite@4.5.3(@types/node@24.19.0)(terser@5.51.2))
       archiver: 7.0.1
       arrify: 1.0.1
       async-mutex: 0.4.1
@@ -13956,6 +14009,137 @@ snapshots:
       use-device-pixel-ratio: 1.1.2(react@18.2.0)
       use-hot-module-reload: 2.0.0(react@18.2.0)
       use-sync-external-store: 1.7.0(react@18.2.0)
+      vite: 4.5.3(@types/node@24.19.0)(lightningcss@1.33.0)(terser@5.51.2)
+      yargs: 17.7.2
+    transitivePeerDependencies:
+      - '@types/node'
+      - '@types/react'
+      - bare-abort-controller
+      - bare-buffer
+      - bufferutil
+      - canvas
+      - less
+      - lightningcss
+      - react-native
+      - react-native-b4a
+      - sass
+      - stylus
+      - sugarss
+      - supports-color
+      - terser
+      - utf-8-validate
+
+  sanity@3.37.1(@types/node@24.19.0)(styled-components@6.5.3(css-to-react-native@3.2.0))(supports-color@8.1.1)(terser@5.51.2):
+    dependencies:
+      '@dnd-kit/core': 6.3.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@dnd-kit/modifiers': 6.0.1(@dnd-kit/core@6.3.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react@18.2.0)
+      '@dnd-kit/sortable': 7.0.2(@dnd-kit/core@6.3.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react@18.2.0)
+      '@dnd-kit/utilities': 3.2.2(react@18.2.0)
+      '@juggle/resize-observer': 3.4.0
+      '@portabletext/react': 3.0.17(react@18.2.0)
+      '@rexxars/react-json-inspector': 8.0.1(react@18.2.0)
+      '@sanity/asset-utils': 1.3.0
+      '@sanity/bifur-client': 0.3.1
+      '@sanity/block-tools': 3.37.1
+      '@sanity/cli': 3.37.1(supports-color@8.1.1)
+      '@sanity/client': 6.15.11
+      '@sanity/color': 3.0.8
+      '@sanity/diff': 3.37.1
+      '@sanity/diff-match-patch': 3.2.1
+      '@sanity/eventsource': 5.0.4
+      '@sanity/export': 3.37.1(supports-color@8.1.1)
+      '@sanity/icons': 2.11.7(react@18.2.0)
+      '@sanity/image-url': 1.0.2
+      '@sanity/import': 3.37.1(supports-color@8.1.1)
+      '@sanity/logos': 2.2.5(react@18.2.0)
+      '@sanity/migrate': 3.37.1(supports-color@8.1.1)
+      '@sanity/mutator': 3.37.1(supports-color@8.1.1)
+      '@sanity/portable-text-editor': 3.37.1(rxjs@7.8.2)(styled-components@6.5.3(css-to-react-native@3.2.0))(supports-color@8.1.1)
+      '@sanity/presentation': 1.12.3(@sanity/client@6.15.11)(react-is@18.2.0)(styled-components@6.5.3(css-to-react-native@3.2.0))
+      '@sanity/schema': 3.37.1(supports-color@8.1.1)
+      '@sanity/telemetry': 0.7.7
+      '@sanity/types': 3.37.1
+      '@sanity/ui': 2.1.1(react-is@18.2.0)(styled-components@6.5.3(css-to-react-native@3.2.0))
+      '@sanity/util': 3.37.1
+      '@sanity/uuid': 3.0.3
+      '@tanstack/react-virtual': 3.0.0-beta.54(react@18.2.0)
+      '@types/react-copy-to-clipboard': 5.0.7
+      '@types/react-is': 18.2.4
+      '@types/shallow-equals': 1.0.3
+      '@types/speakingurl': 13.0.6
+      '@types/tar-stream': 3.1.3
+      '@types/use-sync-external-store': 0.0.6
+      '@vitejs/plugin-react': 4.2.1(supports-color@8.1.1)(vite@4.5.3(@types/node@24.19.0)(terser@5.51.2))
+      archiver: 7.0.1
+      arrify: 1.0.1
+      async-mutex: 0.4.1
+      chalk: 4.1.2
+      chokidar: 3.6.0
+      classnames: 2.5.1
+      color2k: 2.0.4
+      configstore: 5.0.1
+      connect-history-api-fallback: 1.6.0
+      console-table-printer: 2.16.1
+      dataloader: 2.2.3
+      date-fns: 2.30.0
+      debug: 4.4.3(supports-color@8.1.1)
+      esbuild: 0.20.2
+      esbuild-register: 3.5.0(esbuild@0.20.2)(supports-color@8.1.1)
+      execa: 2.1.0
+      exif-component: 1.0.1
+      framer-motion: 11.0.8(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      get-it: 8.8.3
+      get-random-values-esm: 1.0.2
+      groq-js: 1.30.3(supports-color@8.1.1)
+      hashlru: 2.3.0
+      history: 5.3.0
+      i18next: 23.11.0
+      import-fresh: 3.3.1
+      is-hotkey-esm: 1.0.0
+      jsdom: 23.2.0(supports-color@8.1.1)
+      jsdom-global: 3.0.2(jsdom@23.2.0(supports-color@8.1.1))
+      json-lexer: 1.2.0
+      json-reduce: 3.0.0
+      json5: 2.2.3
+      lodash: 4.18.1
+      log-symbols: 2.2.0
+      mendoza: 3.0.8
+      module-alias: 2.2.3
+      nano-pubsub: 3.0.0
+      nanoid: 3.3.19
+      observable-callback: 1.0.3(rxjs@7.8.2)
+      oneline: 1.0.3
+      open: 8.4.2
+      p-map: 7.0.8
+      pirates: 4.0.7
+      pluralize-esm: 9.0.5
+      polished: 4.3.1
+      pretty-ms: 7.0.1
+      raf: 3.4.1
+      react-copy-to-clipboard: 5.1.0(react@18.2.0)
+      react-fast-compare: 3.2.2
+      react-focus-lock: 2.13.7(@types/react@18.2.75)(react@18.2.0)
+      react-i18next: 13.5.0(i18next@23.11.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      react-is: 18.2.0
+      react-refractor: 2.1.7(react@18.2.0)
+      react-rx: 2.1.3(react@18.2.0)(rxjs@7.8.2)
+      read-pkg-up: 7.0.1
+      refractor: 3.6.0
+      resolve-from: 5.0.0
+      rimraf: 3.0.2
+      rxjs: 7.8.2
+      rxjs-exhaustmap-with-trailing: 2.1.1(rxjs@7.8.2)
+      sanity-diff-patch: 3.0.2
+      scroll-into-view-if-needed: 3.1.0
+      semver: 7.8.5
+      shallow-equals: 1.0.0
+      speakingurl: 14.0.1
+      styled-components: 6.5.3(css-to-react-native@3.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      tar-fs: 2.1.1
+      tar-stream: 3.2.1
+      use-device-pixel-ratio: 1.1.2(react@18.2.0)
+      use-hot-module-reload: 2.0.0(react@18.2.0)
+      use-sync-external-store: 1.7.0(react@19.3.0)
       vite: 4.5.3(@types/node@24.19.0)(lightningcss@1.33.0)(terser@5.51.2)
       yargs: 17.7.2
     transitivePeerDependencies:

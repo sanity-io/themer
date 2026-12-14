@@ -44,10 +44,12 @@
     "test:watch": "vitest",
     "watch": "tsdown --watch"
   },
+  "dependencies": {
+    "@sanity/ui": "catalog:"
+  },
   "devDependencies": {
     "@sanity/color": "catalog:",
     "@sanity/tsdown-config": "catalog:",
-    "@sanity/ui": "catalog:",
     "@types/node": "catalog:",
     "rimraf": "catalog:",
     "tsdown": "catalog:",
@@ -55,7 +57,12 @@
     "vitest": "catalog:"
   },
   "peerDependencies": {
-    "@sanity/ui": "^2 || ^3 || ^4"
+    "sanity": "^3 || ^4 || ^5 || ^6 || ^7"
+  },
+  "peerDependenciesMeta": {
+    "sanity": {
+      "optional": true
+    }
   },
   "engines": {
     "node": ">=20.19 <22 || >=22.12"

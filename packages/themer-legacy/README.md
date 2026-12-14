@@ -6,7 +6,7 @@ The hosted Themer service ([themer.sanity.build](https://themer.sanity.build)) a
 npm install @sanity/themer-legacy
 ```
 
-`@sanity/ui` is its only peer dependency, so the themes are built with the `@sanity/ui` your Studio already has. It supports `@sanity/ui` 2, 3 and 4, one of which every Studio since `sanity` 3.25 ships with, and all three generate the same colors as the hosted service.
+`@sanity/ui` is its only dependency, installed with it, so there is nothing else to add to your Studio. It supports Studio v3 through v7.
 
 ## Migrating from themer.sanity.build
 
@@ -53,7 +53,7 @@ const theme = buildThemeFromUrl('?preset=verdant')
 
 Once migrated, remove any `themer.d.ts` module declarations and `urlImports` config that the URL imports needed.
 
-The generated theme carries no `__themer` flag, which is the one intentional difference from the hosted module. Sanity Studio uses that flag to throw away the fonts the hosted module bundled, because they had drifted from the Studio's own; here the fonts come from the Studio's own `@sanity/ui`, so there is nothing to throw away.
+The generated theme carries no `__themer` flag, which is the one intentional difference from the hosted module. Sanity Studio uses that flag to throw away the fonts the hosted module bundled, because they had drifted from the Studio's own; here the fonts come from the `@sanity/ui` this package depends on, so there is nothing to throw away.
 
 ## Migrating from `@sanity/themer/legacy`
 
